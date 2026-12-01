@@ -161,9 +161,6 @@ graph TD
    * `VITE_API_URL` = `https://your-render-url-here.onrender.com/api` (Make sure to append `/api` at the end!)
 5. Click **Deploy**. Vercel will bundle your assets and serve them globally on a premium `.vercel.app` domain. 
 
-*Your fully glassmorphic MERN application is now globally live, securely connected, and ready to show the world!*
-
----
 
 ## 🤝 Contributing
 
